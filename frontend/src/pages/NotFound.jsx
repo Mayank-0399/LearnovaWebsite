@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function NotFound(){return <div className="container-page py-28 text-center"><div className="text-8xl font-display font-extrabold text-purple">404</div><h1 className="text-3xl font-bold mt-4">This page wandered off.</h1><p className="text-slate-500 mt-3">Let’s get you back to something useful.</p><Link to="/" className="inline-block bg-ink text-white rounded-xl px-6 py-3 mt-7 font-bold">Back home</Link></div>}
